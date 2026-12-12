@@ -2,7 +2,17 @@
   "name": "campus-placement",
   "private": true,
   "type": "module",
-  "scripts": {"build": "vite build", "dev": "vite"},
-  "dependencies": {"lucide-react": "^0.468.0", "react": "^19.0.0", "react-dom": "^19.0.0"},
-  "devDependencies": {"vite": "^6.4.1"}
+  "scripts": {
+    "build": "vite build",
+    "dev": "vite"
+  },
+  "dependencies": {
+    "framer-motion": "^15.0.2",
+    "lucide-react": "^0.468.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0"
+  },
+  "devDependencies": {
+    "vite": "^6.4.1"
+  }
 }
